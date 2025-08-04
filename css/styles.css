@@ -1,0 +1,93 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #fffafc;
+  color: #4a4a4a;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+}
+
+#encabezado {
+  background: linear-gradient(to right, #fddde6, #ffe4ec);
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+#encabezado h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  color: #d63384;
+}
+
+#encabezado p {
+  font-size: 1.2em;
+  color: #7a4e68;
+}
+
+.presentacion {
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: #fef1f6;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(255, 192, 203, 0.2);
+}
+
+.contenido-presentacion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contenido-presentacion p {
+  margin-top: 30px;
+  text-align: center;
+  max-width: 700px;
+}
+
+.presentacion img {
+  max-width: 500px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.experiencia {
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: #e7f7f6;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 200, 200, 0.1);
+}
+
+.experiencia ul {
+  list-style-type: "✨ ";
+  padding-left: 20px;
+  font-size: 1.1em;
+}
+
+.contacto {
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: #fff3f0;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+#pie {
+  background-color: #ffb6c1;
+  text-align: center;
+  padding: 20px;
+  color: white;
+  font-weight: bold;
+  font-family: 'Quicksand', sans-serif;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #d63384;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
